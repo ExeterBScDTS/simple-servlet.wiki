@@ -4,7 +4,7 @@ Download the Jetty Servlet Engine here https://www.eclipse.org/jetty/
 
 See https://www.eclipse.org/jetty/documentation/current/architecture.html for an overview of the architecture.
 
-Or for quick testing add thr plugin to your ```pom.xml```
+Or for quick testing add the plugin to your ```pom.xml```
 
 ```<build>
     <plugins>
@@ -15,4 +15,7 @@ Or for quick testing add thr plugin to your ```pom.xml```
         </plugin>
     </plugins>
 </build>```
+
+See https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html for more information.
+ 
 
