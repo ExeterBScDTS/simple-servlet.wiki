@@ -4,18 +4,6 @@ Download the Jetty Servlet Engine here https://www.eclipse.org/jetty/
 
 See https://www.eclipse.org/jetty/documentation/current/architecture.html for an overview of the architecture.
 
-Or for quick testing add the plugin to your ```pom.xml```
-
-```<build>
-    <plugins>
-        <plugin>
-            <groupId>org.eclipse.jetty</groupId>
-            <artifactId>jetty-maven-plugin</artifactId>
-            <version>9.4.12-SNAPSHOT</version>
-        </plugin>
-    </plugins>
-</build>```
-
-See https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html for more information.
+See https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html for more information on the Jetty plugin.
  
 
