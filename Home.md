@@ -6,4 +6,6 @@ See https://www.eclipse.org/jetty/documentation/current/architecture.html for an
 
 See https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html for more information on the Jetty plugin.
  
+To run a servlet in Jetty from the command line use
 
+```java -jar jetty-runner.jar application.war```
