@@ -10,8 +10,9 @@ To run a servlet in Jetty from the command line use
 
 ```java -jar jetty-runner.jar application.war```
 
+## Issues
 
-I got an error with the Jetty extension
+I got an error with the VS Code Jetty extension
 
 ```java.lang.IllegalStateException: Config does not exist: file:///C:/Users/ms843/AppData/Local/Programs/Microsoft%20VS%20Code/etc/realm.properties```
 
