@@ -9,3 +9,10 @@ See https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html fo
 To run a servlet in Jetty from the command line use
 
 ```java -jar jetty-runner.jar application.war```
+
+
+I got an error with the Jetty extension
+
+```java.lang.IllegalStateException: Config does not exist: file:///C:/Users/ms843/AppData/Local/Programs/Microsoft%20VS%20Code/etc/realm.properties```
+
+Easily resolved by clicking on the link to create the missing file.
