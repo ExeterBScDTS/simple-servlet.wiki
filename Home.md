@@ -24,4 +24,4 @@ I got an error with the VS Code Jetty extension
 
 ```java.lang.IllegalStateException: Config does not exist: file:///C:/Users/ms843/AppData/Local/Programs/Microsoft%20VS%20Code/etc/realm.properties```
 
-Easily resolved by clicking on the link to create the missing file.
+Easily resolved by holding CRTL and clicking on the link to open the file then accepting the dialog to create the missing file.
